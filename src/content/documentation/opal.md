@@ -66,13 +66,13 @@ pnpm --filter @ewanc26/opal build
 
 ```bash
 # Convert Twitter archive
-pnpm --filter @ewanc26/opal start -- --source twitter --input tweets.js --output posts.json
+pnpm --filter @ewanc26/opal start --source twitter --input tweets.js --output posts.json
 
 # Convert Mastodon outbox
-pnpm --filter @ewanc26/opal start -- --source mastodon --input outbox.json --output posts.json
+pnpm --filter @ewanc26/opal start --source mastodon --input outbox.json --output posts.json
 
 # Convert and publish (dry run first)
-pnpm --filter @ewanc26/opal start -- --source nostr --input events.json --publish --dry-run
+pnpm --filter @ewanc26/opal start --source nostr --input events.json --publish --dry-run
 ```
 
 ### Command Line Options
