@@ -80,7 +80,7 @@ jasper -i instagram-export.zip -v
 
 ```bash
 # Sign in via browser
-jasper --oauth-login
+jasper --login
 
 # Sessions are stored in ~/.jasper/oauth.json
 ```
@@ -188,7 +188,7 @@ Imported to **Spark**:
 | `-v, --verbose`       | Enable debug logging                                 |
 | `-q, --quiet`         | Suppress non-essential output                        |
 | `-y, --yes`           | Skip confirmation prompts                            |
-| `--oauth-login`       | Sign in via OAuth                                    |
+| `--login`             | Sign in via OAuth                                    |
 | `--logout [DID]`      | Sign out (removes stored session)                    |
 | `--list-sessions`     | List stored OAuth sessions                           |
 
