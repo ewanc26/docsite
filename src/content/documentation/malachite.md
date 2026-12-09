@@ -75,7 +75,7 @@ Signs in via your browser — your password is never shared with Malachite. The 
 
 ```bash
 # From the pkgs root
-pnpm --filter @ewanc26/malachite start -- --oauth-login
+pnpm --filter @ewanc26/malachite start --login
 ```
 
 This opens your browser at your PDS's OAuth authorisation screen. After approving, you're redirected back and the session is saved. Subsequent imports will use the stored session automatically — no flags required.
@@ -85,20 +85,20 @@ This opens your browser at your PDS's OAuth authorisation screen. After approvin
 If you prefer not to use OAuth, pass your handle and an [app password](https://bsky.app/settings/app-passwords) directly. The credentials are encrypted and saved for future runs.
 
 ```bash
-pnpm --filter @ewanc26/malachite start -- -h alice.bsky.social -p xxxx-xxxx-xxxx-xxxx -i lastfm.csv -y
+pnpm --filter @ewanc26/malachite start -h alice.bsky.social -p xxxx-xxxx-xxxx-xxxx -i lastfm.csv -y
 ```
 
 ### Quick Start
 
 ```bash
 # Sign in with OAuth first (one-time)
-pnpm --filter @ewanc26/malachite start -- --oauth-login
+pnpm --filter @ewanc26/malachite start --login
 
 # Then run in interactive mode (recommended for first-time use)
 pnpm --filter @ewanc26/malachite start
 
 # Or pass arguments directly — stored OAuth session is used automatically
-pnpm --filter @ewanc26/malachite start -- -i lastfm.csv -y
+pnpm --filter @ewanc26/malachite start -i lastfm.csv -y
 ```
 
 Interactive mode walks you through everything: choosing a mode, checking for stored sessions, picking files, and setting optional flags.
@@ -109,40 +109,40 @@ All commands run from the `pkgs` root. These assume a stored OAuth session; pass
 
 ```bash
 # Import from Last.fm CSV
-pnpm --filter @ewanc26/malachite start -- -i lastfm.csv -y
+pnpm --filter @ewanc26/malachite start -i lastfm.csv -y
 
 # Import Spotify export
-pnpm --filter @ewanc26/malachite start -- -i spotify-export/ -m spotify -y
+pnpm --filter @ewanc26/malachite start -i spotify-export/ -m spotify -y
 
 # Import Apple Music export
-pnpm --filter @ewanc26/malachite start -- -i Apple_Music_Play_Activity.csv -m apple -y
+pnpm --filter @ewanc26/malachite start -i Apple_Music_Play_Activity.csv -m apple -y
 
 # Import YouTube Music export
-pnpm --filter @ewanc26/malachite start -- -i watch-history.json -m youtube -y
+pnpm --filter @ewanc26/malachite start -i watch-history.json -m youtube -y
 
 # Combined mode: Merge Last.fm, Spotify, Apple Music & YouTube Music
-pnpm --filter @ewanc26/malachite start -- -i lastfm.csv --spotify-input spotify-export/ --apple-input Apple_Music_Play_Activity.csv --youtube-input watch-history.json -m combined -y
+pnpm --filter @ewanc26/malachite start -i lastfm.csv --spotify-input spotify-export/ --apple-input Apple_Music_Play_Activity.csv --youtube-input watch-history.json -m combined -y
 
 # Sync (skip already-imported records)
-pnpm --filter @ewanc26/malachite start -- -i lastfm.csv -m sync -y
+pnpm --filter @ewanc26/malachite start -i lastfm.csv -m sync -y
 
 # Remove duplicates from your Teal feed
-pnpm --filter @ewanc26/malachite start -- -m deduplicate
+pnpm --filter @ewanc26/malachite start -m deduplicate
 
 # Migrate legacy fm.teal.alpha.feed.play scrobbles into fm.teal.feed.play
-pnpm --filter @ewanc26/malachite start -- -m polish
+pnpm --filter @ewanc26/malachite start -m polish
 
 # Preview without publishing
-pnpm --filter @ewanc26/malachite start -- -i lastfm.csv --dry-run
+pnpm --filter @ewanc26/malachite start -i lastfm.csv --dry-run
 
 # List stored OAuth sessions
-pnpm --filter @ewanc26/malachite start -- --list-sessions
+pnpm --filter @ewanc26/malachite start --list-sessions
 
 # Sign out
-pnpm --filter @ewanc26/malachite start -- --logout
+pnpm --filter @ewanc26/malachite start --logout
 
 # Sign out a specific session by DID
-pnpm --filter @ewanc26/malachite start -- --logout -h did:plc:xxxx
+pnpm --filter @ewanc26/malachite start --logout -h did:plc:xxxx
 ```
 
 ## Import Modes
@@ -171,7 +171,7 @@ pnpm --filter @ewanc26/malachite start -- --logout -h did:plc:xxxx
 To preview a migration without touching your repository:
 
 ```bash
-pnpm --filter @ewanc26/malachite start -- -m polish --dry-run
+pnpm --filter @ewanc26/malachite start -m polish --dry-run
 ```
 
 ## Command Line Options
@@ -180,7 +180,7 @@ pnpm --filter @ewanc26/malachite start -- -m polish --dry-run
 
 | Option                     | Description                                                                          |
 | -------------------------- | ------------------------------------------------------------------------------------ |
-| `--oauth-login`            | Sign in via OAuth — opens browser, saves session (recommended)                       |
+| `--login`                  | Sign in via OAuth — opens browser, saves session (recommended)                       |
 | `--logout`                 | Remove stored OAuth session (`--handle <did>` to target a specific one)              |
 | `--list-sessions`          | List all stored OAuth sessions                                                       |
 | `--handle <handle>` / `-h` | ATProto handle or DID (for app-password auth, or to target a specific OAuth session) |
@@ -278,7 +278,7 @@ All CLI data is stored in `~/.malachite/`:
 
 App-password credentials are saved automatically after every successful login and encrypted using a key derived from your hostname and username, making them machine-specific. Clear them with `--clear-credentials`.
 
-OAuth sessions are saved automatically after `--oauth-login` and refresh automatically when the access token expires. Clear them with `--logout`.
+OAuth sessions are saved automatically after `--login` and refresh automatically when the access token expires. Clear them with `--logout`.
 
 ## Record Format
 
