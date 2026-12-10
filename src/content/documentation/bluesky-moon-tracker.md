@@ -7,7 +7,9 @@ draft: false
 atUri: 'at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3mfyqfntcno25'
 ---
 
-[bluesky-moon-tracker](https://github.com/ewanc26/bluesky-moon-tracker) is a Rust bot that posts daily moon phase updates to Bluesky at 00:00 UTC. Messages are tailored to the lunar phase and current month, with a lycanthropic flavour, British references, and occasional Pride references in June.
+[bluesky-moon-tracker](https://github.com/ewanc26/bluesky-moon-tracker) is a Rust bot that posts daily moon phase updates to Bluesky at 00:00 UTC.
+
+> **No maintenance intended.** The bot is finished and will not receive regular updates. Messages are tailored to the lunar phase and current month, with a lycanthropic flavour, British references, and occasional Pride references in June.
 
 Built with [atrium-rs](https://github.com/atrium-rs/atrium) for AT Protocol, compiled to a ~3 MB static binary with rustls-tls (no OpenSSL).
 

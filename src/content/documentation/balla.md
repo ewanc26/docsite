@@ -27,6 +27,10 @@ Web, iOS and Android. Expo SDK 58, React Native 0.88.1, TypeScript (app version 
 
 CI installs from the committed lockfile and runs the typecheck, dependency audit, deterministic test suite, static-site build and icon sync on every push and pull request.
 
+## Install on a phone
+
+For iOS, use the AltStore Classic source at [balla.croft.click/install](https://balla.croft.click/install). Android builds come from Balla's own F-Droid repository, listed on the same page. Release builds are described in the repository's `docs/distribution.md`.
+
 ## Getting started
 
 Requires Node 22+, an Expo-friendly native toolchain, and Xcode or Android Studio. OAuth needs a custom URL scheme and native crypto, so Balla runs in a development build, not Expo Go.

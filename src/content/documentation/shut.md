@@ -10,6 +10,8 @@ draft: false
 
 To use it, open [@shut.croft.click](https://bsky.app/profile/shut.croft.click) on Bluesky and subscribe to the labeller. Labelling started on 25 November 2026; earlier posts are not covered. The website is at [shut.croft.click](https://shut.croft.click).
 
+Posts get `incel-language` and profiles get `incel-language-profile`. Each also has a broader label for incel influenced language: `incel-language-strict` for posts and `incel-language-profile-strict` for profiles. It covers a single ambiguous term and coinages on incel templates, such as "-pilled" and "-maxxing". It is off by default, and subscribers who want it can switch it to hide or warn.
+
 ## What gets labelled
 
 It reads post text, hashtags, image and video descriptions, link cards, display names and bios. Common disguises, such as lookalike characters and spaced-out letters, are undone before matching.
@@ -34,6 +36,10 @@ pnpm sample 60
 ```
 
 `judge` shows how one piece of text is judged. `sample` prints matches from live posts for a number of seconds. Neither needs an account or publishes labels. Sample output quotes real people, so don't share it.
+
+## Experimental judge
+
+An AI model can give a second opinion on posts and profiles that hit only one ambiguous group. It cannot write labels, and it is off by default. Set `AI_JUDGE=shadow` in `.env` to log what it would have labelled.
 
 ## Running a labeller
 
