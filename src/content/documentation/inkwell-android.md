@@ -39,7 +39,7 @@ Both share the same AT Protocol data model shapes, Constellation cross-repo disc
 
 ## Status
 
-**Experimental, but most of the parity gap is closed.** Version 2.7.2 (versionCode 17), minimum Android 8.0 (API 26), compiling and targeting SDK 36. The reader, discover, writer, comments/interactions and notification flows are implemented; the client is still labelled experimental in the app and on the website.
+**Experimental, but most of the parity gap is closed.** Version 2.7.3 (versionCode 18), the build on the self-hosted F-Droid repository, minimum Android 8.0 (API 26), compiling and targeting SDK 36. The reader, discover, writer, comments/interactions and notification flows are implemented; the client is still labelled experimental in the app and on the website.
 
 ## Distribution
 
