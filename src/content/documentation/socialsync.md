@@ -7,6 +7,8 @@ draft: false
 atUri: 'at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3mr6udttmr72s'
 ---
 
+> **Archived:** this repository is archived on GitHub and is no longer maintained. The latest release is v0.8.0-Paper.
+
 [Social Sync for Paper](https://github.com/ewanc26/socialsync) is a Paper plugin that links Minecraft player UUIDs to AT Protocol identities, publishes Minecraft lexicon and Bluesky records, consumes Jetstream, and exposes an embedded read-only AppView dashboard.
 
 ## Features
