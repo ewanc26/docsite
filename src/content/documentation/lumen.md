@@ -4,6 +4,7 @@ description: An unofficial, community-developed Stream.place viewer for the Nint
 date: 2026-12-10
 tags: [wii-u, c, stream-place, atproto, video, homebrew]
 draft: false
+atUri: "at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n4czqobfyg2n"
 ---
 
 [Lumen](https://github.com/ewanc26/lumen) is an unofficial, community-developed [Stream.place](https://stream.place) viewer for the Nintendo Wii U. It lets you discover and watch Stream.place content on the console. It is a **viewing client only**: it does not broadcast, upload or create streams.
