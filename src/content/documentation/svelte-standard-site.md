@@ -9,7 +9,7 @@ atUri: "at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3mfyqfhun3o
 
 [@ewanc26/svelte-standard-site](https://github.com/ewanc26/pkgs/tree/main/packages/svelte-standard-site) is a SvelteKit component library for the [Standard.site](https://standard.site/) protocol and [Leaflet](https://leaflet.pub) — specs for storing longform content on AT Protocol. It supports reading content from AT Protocol, publishing to it, federated Bluesky comments, native Leaflet comments, recommendations, subscriptions, content verification, and a complete design system.
 
-The canonical source is the [`@ewanc26/pkgs`](/projects/pkgs) monorepo, where it is currently at v0.2.5. The standalone [`ewanc26/svelte-standard-site`](https://github.com/ewanc26/svelte-standard-site) repository is a historical copy at v0.1.0; issues and pull requests should go to the monorepo.
+The canonical source is the [`@ewanc26/pkgs`](/projects/pkgs) monorepo, where it is currently at v0.2.7. The standalone [`ewanc26/svelte-standard-site`](https://github.com/ewanc26/svelte-standard-site) repository is a historical copy at v0.1.0; issues and pull requests should go to the monorepo.
 
 ## Installation
 
