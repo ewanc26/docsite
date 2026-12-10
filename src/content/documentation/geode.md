@@ -12,11 +12,11 @@ The emoji and the pack are written to your own account as [Bluemoji](https://col
 
 The name continues the mineral theme: a geode is a plain-looking rock that opens up to a cavity full of crystals. A ZIP is much the same, a plain file that opens up to a pile of small, shiny images.
 
-Try it at [geode.croft.click](https://geode.croft.click), part of the [croft.click](/projects/croft-click) toolkit. Source: [`packages/geode`](https://github.com/ewanc26/pkgs/tree/main/packages/geode) (CLI and library) and [`packages/geode-web`](https://github.com/ewanc26/pkgs/tree/main/packages/geode-web) (web app) in the [`@ewanc26/pkgs`](/projects/pkgs) monorepo.
+Try it at [croft.click/geode](https://croft.click/geode), part of the [croft.click](/projects/croft-click) toolkit. Source: [`packages/geode`](https://github.com/ewanc26/pkgs/tree/main/packages/geode) (CLI and library) and [`packages/geode-web`](https://github.com/ewanc26/pkgs/tree/main/packages/geode-web) (web app) in the [`@ewanc26/pkgs`](/projects/pkgs) monorepo.
 
 ## Usage Options
 
-**Web interface**: open [geode.croft.click](https://geode.croft.click), sign in with AT Protocol OAuth, choose the ZIP, check the emoji and their names, and import. The ZIP is read in your browser; the images go only to your own PDS.
+**Web interface**: open [croft.click/geode](https://croft.click/geode), sign in with AT Protocol OAuth, choose the ZIP, check the emoji and their names, and import. The ZIP is read in your browser; the images go only to your own PDS.
 
 **CLI**: `@ewanc26/geode` on npm, for the terminal, scripts or very large packs.
 
@@ -123,7 +123,7 @@ pnpm --filter @ewanc26/geode type-check   # Type checking
 pnpm --filter @ewanc26/geode test         # Tests
 
 # Web frontend
-pnpm --filter @ewanc26/geode-web dev      # Dev server at http://127.0.0.1:5177
+pnpm --filter @ewanc26/geode-web dev      # Dev server at http://127.0.0.1:5177/geode
 pnpm --filter @ewanc26/geode-web build    # Build for deployment
 ```
 
