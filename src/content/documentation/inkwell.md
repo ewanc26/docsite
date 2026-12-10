@@ -7,7 +7,7 @@ draft: false
 atUri: "at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3mpht4rggcp27"
 ---
 
-[Inkwell](https://github.com/ewanc26/inkwell) is a native reader and writer for the [Standard.site](https://standard.site) publishing ecosystem on AT Protocol. **Version 2.7.2** ships as an iOS app and an Android app from one monorepo, which also holds a shared Kotlin Multiplatform core and the marketing/legal [website](/projects/inkwell-website). The [Android client](/projects/inkwell-android) remains labelled experimental, but most of the parity gap has closed.
+[Inkwell](https://github.com/ewanc26/inkwell) is a native reader and writer for the [Standard.site](https://standard.site) publishing ecosystem on AT Protocol. **Version 2.7.3** ships as an iOS app and an Android app from one monorepo, which also holds a shared Kotlin Multiplatform core and the marketing/legal [website](/projects/inkwell-website). The [Android client](/projects/inkwell-android) remains labelled experimental, but most of the parity gap has closed.
 
 ## Features
 

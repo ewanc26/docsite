@@ -9,7 +9,7 @@ atUri: 'at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3mr6udwjdwh
 
 [MetalBear](https://github.com/ewanc26/metalbear) is an AT Protocol Personal Data Server written in C23 and built on [Wolfram](https://github.com/ewanc26/wolfram). It hosts multiple accounts and federates with Bluesky's relays and AppView.
 
-**Version:** 0.45.0 (release stage: beta)
+**Version:** 0.68.2 (release stage: beta)
 
 ## Core Features
 
@@ -67,7 +67,7 @@ OAuth tokens support static scopes (`atproto`, `transition:email`, `transition:g
 
 ## Build and Test
 
-MetalBear needs both a C and a C++ compiler. Wolfram's server dependencies are required: `libmicrohttpd`, SQLite, libsecp256k1, OpenSSL, and libcurl. Wolfram is fetched pinned to `v0.41.0` by CMake FetchContent, so no sibling checkout is needed.
+MetalBear needs both a C and a C++ compiler. Wolfram's server dependencies are required: `libmicrohttpd`, SQLite, libsecp256k1, OpenSSL, and libcurl. Wolfram is fetched pinned to `v0.58.0` by CMake FetchContent, so no sibling checkout is needed.
 
 ```sh
 cmake -S . -B build

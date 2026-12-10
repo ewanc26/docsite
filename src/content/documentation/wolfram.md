@@ -9,7 +9,7 @@ atUri: 'at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3mr6udtmcf7
 
 [wolfram](https://github.com/ewanc26/wolfram) is a C/C++ SDK for the AT Protocol — a client-side, wire-level implementation of the protocol, not a port of the upstream `atproto` service backends.
 
-**Version:** 0.44.2
+**Version:** 0.58.0
 
 The runtime library and all generated client code are pure C23. C++ is used for complex or sensitive components behind a C ABI, and an optional header-only `wolfram-cpp` RAII wrapper is available with `WOLFRAM_BUILD_CPP=ON`. The optional Lexicon generator (`wf_lexgen_tool`) is a build-time C++ tool and is never linked into `libwolfram`. Wolfram is not affiliated with Wolfram Alpha or Wolfram Research.
 
