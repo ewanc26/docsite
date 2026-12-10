@@ -13,7 +13,7 @@ Balla exists because of the author's mum: she was comfortable with Facebook and 
 
 ## Status
 
-Web, iOS and Android. Expo SDK 58, React Native 0.88.1, TypeScript (app version 0.63.0). Shipped today:
+Web, iOS and Android. Expo SDK 58, React Native 0.88.1, TypeScript (app version 1.4.1). Shipped today:
 
 - AT Protocol OAuth login (Balla never asks for or stores your password)
 - The chronological Following feed as cards with pull-to-refresh and endless scroll, a composer above it, threads with nested reply branches, and a full-screen image viewer

@@ -13,7 +13,7 @@ Named after the blue mineral, following the naming convention across [wolfram](h
 
 ## Status
 
-**Usable on real hardware** — version 0.14.0. Cobalt is installed and running on a Wii U, and the core Bluesky workflow is usable end-to-end. Host-side compilation, unit tests, link checks, mock-PDS tests and the desktop simulator add coverage, but they do not replace the console.
+**Usable on real hardware** — version 0.23.0. Cobalt is installed and running on a Wii U, and the core Bluesky workflow is usable end-to-end. Host-side compilation, unit tests, link checks, mock-PDS tests and the desktop simulator add coverage, but they do not replace the console.
 
 - TV + GamePad and Off-TV Play layouts
 - Light and dark themes, three post-text sizes and a high-contrast mode, set in Settings and saved to the SD card, with one row to reset them
