@@ -25,13 +25,13 @@ Opal's logo is a sigil designed with pagan symbolism:
 
 Opal comes in two forms:
 
-**Web interface** — the easiest way to get started. Visit [opal.croft.click](https://opal.croft.click), authenticate via ATProto OAuth, upload your export file, and import. Everything runs locally in your browser — no data is sent to any server other than your own PDS.
+**Web interface** — the easiest way to get started. Visit [croft.click/opal](https://croft.click/opal), authenticate via ATProto OAuth, upload your export file, and import. Everything runs locally in your browser — no data is sent to any server other than your own PDS.
 
 **CLI** — a Node.js command-line tool for local use. Useful if you want full control, need to automate imports, or prefer the terminal. Requires cloning the repository and building from source.
 
 ## Web Interface
 
-No installation required. Open [opal.croft.click](https://opal.croft.click) and follow the wizard:
+No installation required. Open [croft.click/opal](https://croft.click/opal) and follow the wizard:
 
 1. **Choose a platform** — Twitter, Mastodon, Threads, or Nostr
 2. **Sign in** — via ATProto OAuth (your credentials are never shared with Opal)
@@ -173,7 +173,7 @@ pnpm --filter @ewanc26/opal type-check   # Type checking
 pnpm --filter @ewanc26/opal dev          # Rebuild and run
 
 # Web frontend
-pnpm --filter @ewanc26/opal-web dev      # Dev server at http://127.0.0.1:5173
+pnpm --filter @ewanc26/opal-web dev      # Dev server at http://127.0.0.1:5174/opal
 pnpm --filter @ewanc26/opal-web build    # Build for deployment
 ```
 

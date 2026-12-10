@@ -26,7 +26,7 @@ The monorepo has since expanded to include Rust CLI tools, Python utilities, and
 | [`@ewanc26/noise-avatar`](/projects/noise-avatar)                 | 0.x     | Deterministic value-noise avatar generation from a string seed — thin wrapper around `@ewanc26/noise`                                       |
 | [`@ewanc26/og`](/projects/og)                                     | 0.x     | Dynamic OpenGraph image generation with noise backgrounds — SvelteKit endpoints, edge runtimes, or plain build scripts                       |
 | [`@ewanc26/bismuth`](/projects/bismuth)                           | 0.x     | Convert `pub.leaflet` / `blog.pckt` / `app.offprint` richtext-block documents (`site.standard.document` records) to Markdown — CLI and library |
-| [`bismuth-web`](/projects/bismuth)                                | 0.x     | Browser-based converter at [bismuth.croft.click](https://bismuth.croft.click) (private, not published to npm)                               |
+| [`bismuth-web`](/projects/bismuth)                                | 0.x     | Browser-based converter at [croft.click/bismuth](https://croft.click/bismuth) (private, not published to npm)                               |
 | [`@ewanc26/svelte-standard-site`](/projects/svelte-standard-site) | 0.x     | SvelteKit library for `site.standard.*` AT Protocol records — design system, federated comments, publishing tools, and content verification |
 | [`@ewanc26/pds-landing`](/projects/pds-landing)                   | 2.x     | Composable Svelte components for an ATProto PDS landing page — terminal-aesthetic UI with live status fetching                              |
 | [`@ewanc26/supporters`](/projects/supporters)                     | 0.x     | SvelteKit component library for displaying Ko-fi supporters, backed by an ATProto PDS                                                       |
@@ -35,16 +35,16 @@ The monorepo has since expanded to include Rust CLI tools, Python utilities, and
 | [`@ewanc26/self-update`](https://github.com/ewanc26/pkgs/tree/main/packages/self-update) | 0.x     | Update notice and self-update command for the @ewanc26 CLI tools, from npm or GitHub releases |
 | [`@ewanc26/tui`](https://github.com/ewanc26/pkgs/tree/main/packages/tui) | 0.x     | Ink terminal interface shared by the command-line importers |
 | [`@ewanc26/malachite`](/projects/malachite)                       | 0.x     | CLI tool for importing Last.fm, Spotify, Apple Music, YouTube Music & ListenBrainz history to AT Protocol as `fm.teal.feed.play` records     |
-| [`malachite-web`](/projects/malachite)                            | 0.x     | SvelteKit web frontend for Malachite at [malachite.croft.click](https://malachite.croft.click) — browser-based import with ATProto OAuth (private, not published to npm) |
+| [`malachite-web`](/projects/malachite)                            | 0.x     | SvelteKit web frontend for Malachite at [croft.click/malachite](https://croft.click/malachite) — browser-based import with ATProto OAuth (private, not published to npm) |
 | [`@ewanc26/jasper`](/projects/jasper)                             | 0.x     | Convert Instagram data exports into posts, stories, and videos on Grain or Spark — CLI and library                                           |
-| [`jasper-web`](/projects/jasper)                                  | 0.x     | Browser-based importer at [jasper.croft.click](https://jasper.croft.click) (private, not published to npm)                                  |
+| [`jasper-web`](/projects/jasper)                                  | 0.x     | Browser-based importer at [croft.click/jasper](https://croft.click/jasper) (private, not published to npm)                                  |
 | [`@ewanc26/opal`](/projects/opal)                                 | 0.x     | Convert Twitter, Mastodon, Threads & Nostr posts to AT Protocol Bluesky posts — CLI and library                                              |
-| [`opal-web`](/projects/opal)                                      | 0.x     | Browser-based converter at [opal.croft.click](https://opal.croft.click) (private, not published to npm)                                     |
-| [`tourmaline`](/projects/tourmaline)                              | 0.x     | AT Protocol scrobble analyser for Teal.fm listening history at [tourmaline.croft.click](https://tourmaline.croft.click) (private, not published to npm) |
+| [`opal-web`](/projects/opal)                                      | 0.x     | Browser-based converter at [croft.click/opal](https://croft.click/opal) (private, not published to npm)                                     |
+| [`tourmaline`](/projects/tourmaline)                              | 0.x     | AT Protocol scrobble analyser for Teal.fm listening history at [croft.click/tourmaline](https://croft.click/tourmaline) (private, not published to npm) |
 | [`@ewanc26/rock-tumbl`](/projects/rock-tumbl) | 0.x | Convert Tumblr blog exports into Standard.site documents — CLI and library, with optional publishing to a PDS                    |
-| [`rock-tumbl-web`](/projects/rock-tumbl) | 0.x | Browser-based converter at [rock-tumbl.croft.click](https://rock-tumbl.croft.click) (private, not published to npm) |
+| [`rock-tumbl-web`](/projects/rock-tumbl) | 0.x | Browser-based converter at [croft.click/rock-tumbl](https://croft.click/rock-tumbl) (private, not published to npm) |
 | [`@ewanc26/geode`](/projects/geode) | 0.x | Import a ZIP of images as a Colibri Social custom emoji pack (Bluemoji records) — CLI and library |
-| [`geode-web`](/projects/geode) | 0.x | Browser-based importer at [geode.croft.click](https://geode.croft.click) (private, not published to npm) |
+| [`geode-web`](/projects/geode) | 0.x | Browser-based importer at [croft.click/geode](https://croft.click/geode) (private, not published to npm) |
 | [`@ewanc26/croft-click`](/projects/croft-click)                   | 1.x     | The [croft.click](https://croft.click) tools directory (private, not published to npm)                                                      |
 | [`@ewanc26/croft-click-core`](https://github.com/ewanc26/pkgs/tree/main/packages/croft-click-core) | 0.x | Shared core logic (publishing, rate limiting, sync, data conversion) behind the croft.click import tools                                    |
 

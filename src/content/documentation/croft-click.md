@@ -9,6 +9,8 @@ atUri: "at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3mtjafatmpx
 
 [croft.click](https://croft.click) is the directory site for Ewan's AT Protocol import and analysis tools — Jasper, Malachite, Bismuth, Opal, Tourmaline, rock-tumbl, and Geode. Every tool is free, runs entirely in the browser, and moves data onto the AT Protocol without a middleman server. croft.click exists to make that toolkit discoverable from one place, and to show it's actually being used.
 
+Each tool lives at a path on croft.click, such as [croft.click/opal](https://croft.click/opal) or [croft.click/malachite](https://croft.click/malachite). They're still deployed separately: croft.click proxies each path to its tool's own deployment, and the old subdomains (`opal.croft.click` and so on) redirect to the paths. The tools share one OAuth client, so signing in to one signs you in to all of them, and signing out of one signs you out of all.
+
 Source: [`packages/croft-click`](https://github.com/ewanc26/pkgs/tree/main/packages/croft-click) in the [`@ewanc26/pkgs`](/projects/pkgs) monorepo. Not published to npm — it's a deployed site, not a library.
 
 ## What's on the page

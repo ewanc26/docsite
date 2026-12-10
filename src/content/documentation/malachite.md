@@ -28,13 +28,13 @@ The sigil represents what the tool does: gathering scattered plays into a protec
 
 Malachite comes in two forms:
 
-**Web interface** — the easiest way to get started. Visit [malachite.croft.click](https://malachite.croft.click), authenticate via ATProto OAuth (recommended) or an app password, upload your export files, and import. Everything runs locally in your browser — no data is sent to any server other than your own PDS.
+**Web interface** — the easiest way to get started. Visit [croft.click/malachite](https://croft.click/malachite), authenticate via ATProto OAuth (recommended) or an app password, upload your export files, and import. Everything runs locally in your browser — no data is sent to any server other than your own PDS.
 
 **CLI** — a Node.js command-line tool for local use. Useful if you want full control over batch settings, need to automate imports, or simply prefer the terminal. Requires cloning the repository and building from source.
 
 ## Web Interface
 
-No installation required. Open [malachite.croft.click](https://malachite.croft.click) and follow the wizard:
+No installation required. Open [croft.click/malachite](https://croft.click/malachite) and follow the wizard:
 
 1. **Choose a mode** — Last.fm, Spotify, combined, sync, deduplicate, or polish
 2. **Sign in** — via ATProto OAuth (recommended; redirects to your PDS and back, your credentials are never shared with Malachite) or an app password
@@ -311,7 +311,7 @@ pnpm --filter @ewanc26/malachite run test         # Run tests
 pnpm --filter @ewanc26/malachite run clean        # Clean build artifacts
 
 # Web frontend
-pnpm --filter @ewanc26/malachite-web dev          # Dev server at http://127.0.0.1:5173
+pnpm --filter @ewanc26/malachite-web dev          # Dev server at http://127.0.0.1:5173/malachite
 pnpm --filter @ewanc26/malachite-web build        # Build for deployment
 ```
 

@@ -8,11 +8,11 @@ draft: false
 
 rock-tumbl converts a [Tumblr](https://www.tumblr.com) blog export into [Standard.site](https://standard.site) `site.standard.document` records. It can create the publication record, upload the export's media to your PDS and publish every post, or just write the converted documents to a JSON file.
 
-Try it at [rock-tumbl.croft.click](https://rock-tumbl.croft.click), part of the [croft.click](/projects/croft-click) toolkit. Source: [`packages/rock-tumbl`](https://github.com/ewanc26/pkgs/tree/main/packages/rock-tumbl) (CLI and library) and [`packages/rock-tumbl-web`](https://github.com/ewanc26/pkgs/tree/main/packages/rock-tumbl-web) (web app) in the [`@ewanc26/pkgs`](/projects/pkgs) monorepo.
+Try it at [croft.click/rock-tumbl](https://croft.click/rock-tumbl), part of the [croft.click](/projects/croft-click) toolkit. Source: [`packages/rock-tumbl`](https://github.com/ewanc26/pkgs/tree/main/packages/rock-tumbl) (CLI and library) and [`packages/rock-tumbl-web`](https://github.com/ewanc26/pkgs/tree/main/packages/rock-tumbl-web) (web app) in the [`@ewanc26/pkgs`](/projects/pkgs) monorepo.
 
 ## Usage Options
 
-**Web interface**: open [rock-tumbl.croft.click](https://rock-tumbl.croft.click), upload the export and add your publication URL or AT URI, then download the documents as JSON or publish them. The export is converted on the server and deleted afterwards.
+**Web interface**: open [croft.click/rock-tumbl](https://croft.click/rock-tumbl), upload the export and add your publication URL or AT URI, then download the documents as JSON or publish them. The export is converted on the server and deleted afterwards.
 
 **CLI**: `@ewanc26/rock-tumbl` on npm. Parsing and conversion happen locally; nothing leaves your machine unless you pass `--publish` (and `--upload-media` for media files).
 
