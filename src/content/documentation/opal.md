@@ -123,6 +123,10 @@ Links, mentions, and hashtags are converted to AT Protocol facets where possible
 
 Opal publishes records sequentially via `com.atproto.repo.createRecord` and monitors rate limit headers in real-time. It dynamically adjusts the delay between posts to stay within your PDS's quota, maintaining a 15% headroom buffer.
 
+## Usage Stats
+
+After publishing, the web app and the CLI each write one `click.croft.toolkit.use` record to your own repo, holding only the number of posts imported and a time, for the usage stats on [croft.click](/projects/croft-click). If you signed in to the CLI before this was added, run `opal --login --handle <handle>` again so the sign-in covers that record.
+
 ## Record Keys
 
 Published records use TID-based record keys derived from each post's original timestamp via [`@ewanc26/tid`](/projects/tid). This ensures chronological sort order and monotonicity — even if posts share the same timestamp, the TID clock advances.

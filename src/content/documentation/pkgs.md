@@ -9,7 +9,7 @@ atUri: 'at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3mghqug32j7
 
 [`@ewanc26/pkgs`](https://github.com/ewanc26/pkgs) is a language-agnostic monorepo containing all of Ewan's publishable packages across multiple programming languages. It was created by extracting the `packages/` subdirectories from their original host repositories ([malachite](https://github.com/ewanc26/malachite) and [website](https://github.com/ewanc26/website)) and migrating the entire [svelte-standard-site](https://github.com/ewanc26/svelte-standard-site) repository — all with full git history preserved via `git subtree`. The standalone malachite repository has since been fully consolidated here too, with the CLI and web frontend split into separate packages.
 
-The monorepo has since expanded to include Rust CLI tools, Python utilities, and a growing family of browser-based AT Protocol import/analysis tools — Jasper, Opal, Bismuth, Malachite, and Tourmaline — each with a CLI or library package plus a `-web` frontend, discoverable together at [croft.click](/projects/croft-click).
+The monorepo has since expanded to include Rust CLI tools, Python utilities, and a growing family of browser-based AT Protocol import/analysis tools — Jasper, Opal, Bismuth, Malachite, Tourmaline, rock-tumbl, and Geode — each with a CLI or library package plus a `-web` frontend, discoverable together at [croft.click](/projects/croft-click).
 
 ## Packages
 
@@ -41,7 +41,10 @@ The monorepo has since expanded to include Rust CLI tools, Python utilities, and
 | [`@ewanc26/opal`](/projects/opal)                                 | 0.x     | Convert Twitter, Mastodon, Threads & Nostr posts to AT Protocol Bluesky posts — CLI and library                                              |
 | [`opal-web`](/projects/opal)                                      | 0.x     | Browser-based converter at [opal.croft.click](https://opal.croft.click) (private, not published to npm)                                     |
 | [`tourmaline`](/projects/tourmaline)                              | 0.x     | AT Protocol scrobble analyser for Teal.fm listening history at [tourmaline.croft.click](https://tourmaline.croft.click) (private, not published to npm) |
-| [`@ewanc26/rock-tumbl`](https://github.com/ewanc26/pkgs/tree/main/packages/rock-tumbl) | 0.x | Convert Tumblr blog exports into Standard.site documents — CLI and library, with optional publishing to a PDS                    |
+| [`@ewanc26/rock-tumbl`](/projects/rock-tumbl) | 0.x | Convert Tumblr blog exports into Standard.site documents — CLI and library, with optional publishing to a PDS                    |
+| [`rock-tumbl-web`](/projects/rock-tumbl) | 0.x | Browser-based converter at [rock-tumbl.croft.click](https://rock-tumbl.croft.click) (private, not published to npm) |
+| [`@ewanc26/geode`](/projects/geode) | 0.x | Import a ZIP of images as a Colibri Social custom emoji pack (Bluemoji records) — CLI and library |
+| [`geode-web`](/projects/geode) | 0.x | Browser-based importer at [geode.croft.click](https://geode.croft.click) (private, not published to npm) |
 | [`@ewanc26/croft-click`](/projects/croft-click)                   | 1.x     | The [croft.click](https://croft.click) tools directory (private, not published to npm)                                                      |
 | [`@ewanc26/croft-click-core`](https://github.com/ewanc26/pkgs/tree/main/packages/croft-click-core) | 0.x | Shared core logic (publishing, rate limiting, sync, data conversion) behind the croft.click import tools                                    |
 
@@ -89,6 +92,7 @@ pnpm add @ewanc26/malachite
 pnpm add @ewanc26/jasper
 pnpm add @ewanc26/opal
 pnpm add @ewanc26/rock-tumbl
+pnpm add @ewanc26/geode
 ```
 
 The `-web` sites, `tourmaline`, `croft-click`, and `croft-click-core` are private and not published to npm — they're deployed apps and internal shared logic, not libraries meant for external use.
