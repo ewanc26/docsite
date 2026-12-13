@@ -4,6 +4,7 @@ description: A 2D pixel-art tower-building civilisation game. Grow one tall buil
 date: 2026-12-10
 tags: [game, godot, csharp, gdscript, pixel-art, simulation]
 draft: false
+atUri: "at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n4czqo34ic26"
 ---
 
 [Tallyhold](https://github.com/ewanc26/tallyhold) is a 2D pixel-art tower-building civilisation game. You grow one tall building a floor at a time, and its residents react to what you build. The design is in the project's brief.

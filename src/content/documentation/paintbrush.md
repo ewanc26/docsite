@@ -4,6 +4,7 @@ description: An esoteric programming language whose source code is surrealist pi
 date: 2026-12-10
 tags: [esoteric, language, compiler, c, cpp, pixel-art]
 draft: false
+atUri: "at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n4czqo4fzg2c"
 ---
 
 [Paintbrush](https://github.com/ewanc26/paintbrush) is an esoteric programming language whose source code is pixel art. You are not meant to be able to read it. Every picture is a working program, and all of them print the same greeting.

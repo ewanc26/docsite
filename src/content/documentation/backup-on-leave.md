@@ -4,6 +4,7 @@ description: A server-side Fabric mod that creates a world backup when the last 
 date: 2026-12-10
 tags: [minecraft, fabric, kotlin, server, backups]
 draft: false
+atUri: "at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n4czqod3ca25"
 ---
 
 [backup-on-leave](https://github.com/ewanc26/backup-on-leave) is a server-side Fabric mod that creates a world backup when the last player leaves the server.

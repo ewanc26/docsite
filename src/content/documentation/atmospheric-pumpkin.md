@@ -4,6 +4,7 @@ description: "AT Protocol integration for the Pumpkin Minecraft: Java Edition se
 date: 2026-12-10
 tags: [minecraft, pumpkin, rust, wasm, atproto, bluesky, plugin]
 draft: false
+atUri: "at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n4czqogbwb2e"
 ---
 
 [atmospheric-pumpkin](https://github.com/ewanc26/atmospheric-pumpkin) connects [Pumpkin](https://github.com/Pumpkin-MC/Pumpkin), the Rust Minecraft: Java Edition server, to the AT Protocol. Post text and screenshots to Bluesky, Spark or Grain, reply and react, and read notifications, profiles and public graph data without leaving the game.

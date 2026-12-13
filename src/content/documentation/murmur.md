@@ -4,6 +4,7 @@ description: An unofficial, community-developed Colibri client for the Nintendo 
 date: 2026-12-10
 tags: [wii-u, c, colibri, atproto, chat, homebrew]
 draft: false
+atUri: "at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n4czqo7kg62n"
 ---
 
 [Murmur](https://github.com/ewanc26/murmur) is an unofficial, community-developed Colibri client for the Nintendo Wii U. It is built from [Cobalt](https://github.com/ewanc26/cobalt) and uses the [Wolfram](https://github.com/ewanc26/wolfram) AT Protocol SDK.

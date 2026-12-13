@@ -4,6 +4,7 @@ description: A CLI and full-screen terminal browser for at-store, the open direc
 date: 2026-12-10
 tags: [atproto, cli, typescript, nodejs, tui, directory]
 draft: false
+atUri: "at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n4czqoep2i25"
 ---
 
 [atstore-terminal](https://github.com/ewanc26/atstore-terminal) is a command-line tool and full-screen terminal browser for [at-store](https://atstore.fyi/en/about), the open directory of Atmosphere apps.

@@ -4,6 +4,7 @@ description: A Bluesky labeller that hides incel language from the people who su
 date: 2026-11-25
 tags: [atproto, bluesky, moderation, typescript]
 draft: false
+atUri: "at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n4czqohotc26"
 ---
 
 [shut](https://github.com/ewanc26/shut) is a Bluesky labeller for incel language. It watches new posts and profile edits and labels the ones using that vocabulary with `incel-language`. Subscribers have labelled content hidden by default, and can change the setting to warn or show it.
