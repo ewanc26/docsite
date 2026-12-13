@@ -11,7 +11,7 @@ Tourmaline is a scrobble analyser for [Teal.fm](https://teal.fm) listening histo
 
 The name follows the same mineral-sigil convention as its siblings: tourmaline is a pleochroic gemstone that shows different colours from different angles — the [watermelon variety](https://en.wikipedia.org/wiki/Tourmaline#Colors) in particular, green rind and rose-pink core, which the logo's crystal zoning echoes.
 
-Try it at [tourmaline.croft.click](https://tourmaline.croft.click), part of the [croft.click](/projects/croft-click) toolkit. Source: [`packages/tourmaline`](https://github.com/ewanc26/pkgs/tree/main/packages/tourmaline) in the [`@ewanc26/pkgs`](/projects/pkgs) monorepo.
+Try it at [croft.click/tourmaline](https://croft.click/tourmaline), part of the [croft.click](/projects/croft-click) toolkit. Source: [`packages/tourmaline`](https://github.com/ewanc26/pkgs/tree/main/packages/tourmaline) in the [`@ewanc26/pkgs`](/projects/pkgs) monorepo.
 
 ## How it works
 

@@ -22,7 +22,7 @@ The name follows ATProto import tools using mineral names — a nod to the patte
 - **Skips duplicates** — Already-imported posts are detected and skipped
 - **Dry run mode** — Preview what would be imported before committing
 - **OAuth authentication** — Secure login via your existing AT Protocol identity
-- **Web interface** — Import from your browser at [jasper.croft.click](https://jasper.croft.click)
+- **Web interface** — Import from your browser at [croft.click/jasper](https://croft.click/jasper)
 
 ## Installation
 
@@ -221,7 +221,7 @@ When the daily limit is reached, Jasper saves your progress and prompts you to c
 
 ## Web Interface
 
-Jasper has a browser-based interface at [jasper.croft.click](https://jasper.croft.click) — no installation required. The web app runs entirely in your browser: your Instagram export is parsed locally, and photos are uploaded directly to your PDS.
+Jasper has a browser-based interface at [croft.click/jasper](https://croft.click/jasper) — no installation required. The web app runs entirely in your browser: your Instagram export is parsed locally, and photos are uploaded directly to your PDS.
 
 The web app uses `@atproto/oauth-client-browser` for authentication. No data passes through any intermediate server.
 
