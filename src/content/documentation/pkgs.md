@@ -45,6 +45,9 @@ The monorepo has since expanded to include Rust CLI tools, Python utilities, and
 | [`rock-tumbl-web`](/projects/rock-tumbl) | 0.x | Browser-based converter at [croft.click/rock-tumbl](https://croft.click/rock-tumbl) (private, not published to npm) |
 | [`@ewanc26/geode`](/projects/geode) | 0.x | Import a ZIP of images as a Colibri Social custom emoji pack (Bluemoji records) — CLI and library |
 | [`geode-web`](/projects/geode) | 0.x | Browser-based importer at [croft.click/geode](https://croft.click/geode) (private, not published to npm) |
+| [`@ewanc26/mii`](https://github.com/ewanc26/pkgs/tree/main/packages/mii) | 0.x | Parse, validate, convert and build Wii and Wii U era Mii data, with AT Protocol records (not yet published to npm) |
+| [`mii-web`](https://github.com/ewanc26/pkgs/tree/main/packages/mii-web) | 0.x | Browser-based Mii editor at [croft.click/mii](https://croft.click/mii) (private, not published to npm) |
+| [`croft-click-desktop`](https://github.com/ewanc26/pkgs/tree/main/packages/croft-click-desktop) | 0.x | Desktop app for the croft.click tools, built with Tauri 2 and Svelte (private, not published to npm) |
 | [`@ewanc26/croft-click`](/projects/croft-click)                   | 1.x     | The [croft.click](https://croft.click) tools directory (private, not published to npm)                                                      |
 | [`@ewanc26/croft-click-core`](https://github.com/ewanc26/pkgs/tree/main/packages/croft-click-core) | 0.x | Shared core logic (publishing, rate limiting, sync, data conversion) behind the croft.click import tools                                    |
 
@@ -59,6 +62,10 @@ The monorepo has since expanded to include Rust CLI tools, Python utilities, and
 | Package                                  | Version | Description                             |
 | ---------------------------------------- | ------- | --------------------------------------- |
 | [`llm-analyser`](/projects/llm-analyser) | 0.x     | Document analysis tool using Ollama LLM |
+
+## croft.click desktop
+
+[`croft-click-desktop`](https://github.com/ewanc26/pkgs/tree/main/packages/croft-click-desktop) runs the importers as a local app, without Node or `npx`. It is a preview: [version 0.1.1](https://github.com/ewanc26/pkgs/releases/tag/croft-click-desktop%2Fv0.1.1) includes shared sign-in and the Malachite import. Bismuth, Geode, Tourmaline and Jasper are on `main` but not yet in a release. Builds are unsigned: OS code signing and notarisation are not enabled.
 
 ## Why a monorepo?
 

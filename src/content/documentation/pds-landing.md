@@ -7,7 +7,7 @@ draft: false
 atUri: "at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3mgivnkdp4725"
 ---
 
-[@ewanc26/pds-landing](https://github.com/ewanc26/pkgs/tree/main/packages/pds-landing) is a composable Svelte 5 component library for building ATProto PDS landing pages. It powers the page served at [pds.ewancroft.uk](https://pds.ewancroft.uk) and is consumed there via a standalone SvelteKit app in the [`nix-config`](https://github.com/ewanc26/nix-config) repository.
+[@ewanc26/pds-landing](https://github.com/ewanc26/pkgs/tree/main/packages/pds-landing) is a composable Svelte 5 component library for building ATProto PDS landing pages. It was built for the landing page of a personal PDS, where a standalone SvelteKit app consumed it.
 
 Part of the [`@ewanc26/pkgs`](/projects/pkgs) monorepo.
 
@@ -130,7 +130,7 @@ All components consume CSS custom properties from `@ewanc26/ui/styles/pds-tokens
 
 ## Deployment
 
-The actual page at `pds.ewancroft.uk` is served by a small SvelteKit app in `nix-config/modules/server/pds-landing`. It consumes this package as an npm dependency, builds to a fully static site with `@sveltejs/adapter-static`, and is served by Caddy in the NixOS configuration:
+The original page was served by a small SvelteKit app in `nix-config/modules/server/pds-landing`. It consumed this package as an npm dependency, built to a fully static site with `@sveltejs/adapter-static`, and was served by Caddy in a NixOS configuration:
 
 ```nix
 # modules/server/pds.nix

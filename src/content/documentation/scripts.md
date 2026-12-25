@@ -7,7 +7,7 @@ draft: false
 atUri: 'at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3mr6udu2cmx2s'
 ---
 
-[scripts](https://github.com/ewanc26/scripts) is a personal collection of repository-audit and AT Protocol mutation scripts for managing self-hosted infrastructure.
+scripts (a private repository) is a personal collection of repository-audit and AT Protocol mutation scripts for managing self-hosted infrastructure.
 
 ## Contents
 

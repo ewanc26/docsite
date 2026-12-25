@@ -7,7 +7,7 @@ draft: false
 atUri: "at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3mpht4rexgp27"
 ---
 
-[letta-writer](https://github.com/ewanc26/letta-writer) is the persistent memory repository for a [Letta](https://letta.com) Code agent specialised in writing and document tasks. It stores the agent's persona, workflow instructions, and skill definitions that shape how the agent thinks and works across sessions.
+letta-writer (a private repository) is the persistent memory repository for a [Letta](https://letta.com) Code agent specialised in writing and document tasks. It stores the agent's persona, workflow instructions, and skill definitions that shape how the agent thinks and works across sessions.
 
 ## Structure
 
