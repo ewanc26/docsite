@@ -7,7 +7,7 @@ draft: false
 atUri: 'at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3mr6udv2yjp2s'
 ---
 
-[letta-coding-agent](https://github.com/ewanc26/letta-coding-agent) is the persistent memory and skill repository for a Letta Code coding agent. It stores the agent's persona, user identity, skills, and reference material projected into the agent's context at runtime.
+letta-coding-agent (a private repository) is the persistent memory and skill repository for a Letta Code coding agent. It stores the agent's persona, user identity, skills, and reference material projected into the agent's context at runtime.
 
 ## Repository Contents
 

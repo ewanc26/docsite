@@ -44,6 +44,8 @@ Murmur needs a per-installation entropy seed. Build with `make bundle` to create
 
 Murmur can sign in with an app password, or through a Wolfram OAuth node. The OAuth route may not work for Colibri yet, so an app password is the reliable choice for now.
 
+Signing in by scanning a QR code straight to your own authorisation server is partly built but **not switched on**. It needs OAuth support in Wolfram and a relay that is not deployed, and it has not had a console pass.
+
 ## Building
 
 You need devkitPro with devkitPPC and the WUT SDK, the Wii U SDL2 and SDL2_ttf portlibs, Wii U curl and mbedTLS, and a sibling checkout of Wolfram at the version in `wolfram.ref`. OpenSSL is needed to generate the entropy seed.

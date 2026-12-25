@@ -38,7 +38,7 @@ The session is saved as plaintext at `sdmc:/3ds/indigo/session.dat`, because the
 
 ## Installing
 
-Indigo's Universal-DB listing is prepared and waiting on its pull request; once merged, Universal-Updater can install Indigo and pick up each new release. Until then, copy `indigo.3dsx` from the [latest release](https://github.com/ewanc26/indigo/releases/latest) to the SD card.
+Indigo is listed in [Universal-DB](https://db.universal-team.net/3ds/indigo), so Universal-Updater can install it and pick up new releases. You can also copy `indigo.3dsx` from the [latest release](https://github.com/ewanc26/indigo/releases/latest) to the SD card.
 
 Universal-Updater installs it flat:
 

@@ -48,6 +48,7 @@ pnpm --filter @ewanc26/croft-click dev
 - [Tourmaline](/projects/tourmaline) — Teal.fm scrobble analyser
 - [rock-tumbl](/projects/rock-tumbl) — Tumblr → Standard.site
 - [Geode](/projects/geode) — ZIP of images → Colibri emoji pack
+- [@mii](https://croft.click/mii) — make Wii and Wii U era Miis and keep them on your own account
 
 ## Licence
 

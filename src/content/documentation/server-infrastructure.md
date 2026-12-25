@@ -7,7 +7,7 @@ draft: false
 atUri: "at://did:plc:ofrbh253gwicbkc5nktqepol/site.standard.document/3n33vrndyqw2v"
 ---
 
-[server-infrastructure](https://github.com/ewanc26/server-infrastructure) is reproducible configuration for the services hosted from `/Volumes/Storage/Server` on macOS using OrbStack, Docker Compose and a system `launchd` daemon.
+server-infrastructure (a private repository) is reproducible configuration for the services hosted from `/Volumes/Storage/Server` on macOS using OrbStack, Docker Compose and a system `launchd` daemon.
 
 Runtime data, databases, Minecraft worlds, backups, credentials, `.env` secret files, API tokens and private keys are deliberately excluded from the repository.
 

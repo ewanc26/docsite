@@ -67,7 +67,7 @@ OAuth tokens support static scopes (`atproto`, `transition:email`, `transition:g
 
 ## Build and Test
 
-MetalBear needs both a C and a C++ compiler. Wolfram's server dependencies are required: `libmicrohttpd`, SQLite, libsecp256k1, OpenSSL, and libcurl. Wolfram is fetched pinned to `v0.58.0` by CMake FetchContent, so no sibling checkout is needed.
+MetalBear needs both a C and a C++ compiler. Wolfram's server dependencies are required: `libmicrohttpd`, SQLite, libsecp256k1, OpenSSL, and libcurl. Wolfram is fetched pinned to `v0.59.0` on `main` by CMake FetchContent, so no sibling checkout is needed.
 
 ```sh
 cmake -S . -B build
@@ -136,4 +136,4 @@ export METALBEAR_ACCOUNT_EMAIL='alice@example.com'
 
 ## Status
 
-This is not yet a production-complete PDS. PLC DID document publication, TLS termination, and operational hardening remain to be implemented.
+MetalBear is in beta. It federates: a running instance is consumed by Bluesky's relays, its commits verify against the key published in the PLC directory, and its posts, profile and media appear on the Bluesky AppView. It does not terminate TLS, so bind it to loopback and put a reverse proxy in front of it; see [`docs/reverse-proxy.md`](https://github.com/ewanc26/metalbear/blob/main/docs/reverse-proxy.md).
