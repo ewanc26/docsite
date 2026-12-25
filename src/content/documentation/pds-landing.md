@@ -128,21 +128,6 @@ All components consume CSS custom properties from `@ewanc26/ui/styles/pds-tokens
 --pds-color-green / red / yellow / shadow
 ```
 
-## Deployment
-
-The original page was served by a small SvelteKit app in `nix-config/modules/server/pds-landing`. It consumed this package as an npm dependency, built to a fully static site with `@sveltejs/adapter-static`, and was served by Caddy in a NixOS configuration:
-
-```nix
-# modules/server/pds.nix
-@landing path / /_app/* /favicon.svg
-handle @landing {
-  root * ${landingPage}
-  file_server
-}
-```
-
-The Nix derivation builds the SvelteKit app at eval time, so the output is reproducible without `node_modules` on the server.
-
 ## Publishing
 
 New versions are published to npm automatically when a tag matching `pds-landing/v*.*.*` is pushed to the monorepo. The GitHub Actions workflow builds the package and publishes it with provenance via OIDC.
