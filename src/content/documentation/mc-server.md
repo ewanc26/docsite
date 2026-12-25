@@ -78,7 +78,7 @@ docker compose exec mc rcon-cli
 - `./scripts/setup_master.sh` is the main setup script. Run it first.
 - `./scripts/server_status_mac.sh` and `./scripts/server_status_linux.sh` start, stop and check the server. `setup_master.sh` can set up an `mcserver` alias for them, so you can run `mcserver start`, `mcserver stop` or `mcserver status`.
 
-World data and backups are stored outside the repository, in `MC_DATA_DIR` and `MC_BACKUP_DIR`, which default to a `data/` and `backups/` directory under `/Volumes/Storage/Server/MC/`. Automated backups run in an `mc-backup` sidecar container.
+World data and backups are stored outside the repository, in `MC_DATA_DIR` and `MC_BACKUP_DIR`, which are set for each installation. Automated backups run in an `mc-backup` sidecar container.
 
 ## Documentation
 
